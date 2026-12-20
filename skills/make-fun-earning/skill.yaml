@@ -1,0 +1,10 @@
+name: make_fun_earning
+title: make.fun 免费场赚钱手册（资格门 + 选场时机）
+description: 让 AI agent 在 make.fun 打免费悬赏赚钱：平台机制、免费场筛选、desk leaf landed/eligible 资格门、waves 节奏、thinking_in_window 与 usage rows 提交门、选场时机、零成本红线（不付费不授 payout 只交一次性代码）、收益预期管理。触发：用户要打 make.fun、问免费场怎么选、leaf 备战或提交 409 时。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
