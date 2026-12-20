@@ -1,0 +1,10 @@
+name: gcp_free_nodes
+title: GCP 免费节点舰队（Always Free + sing-box + 赠金 Vertex）
+description: 用多个 Google Cloud 账号的 Always Free 免费层建自用代理节点舰队并摊流量：结算账号核查、e2-micro + Standard 网络层级建机、sing-box 五协议、域名版导入链接、DNS 配置、多账号轮换提醒，以及用 $300 试用赠金开 Vertex AI Gemini 做内容量产（只用赠金不升级付费）。触发：用户要开 GCP 免费机/免费节点、GCP 流量超了想摊额度、问 GCP 赠金怎么用、开 Vertex/Gemini 时。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
