@@ -1,0 +1,10 @@
+name: msstore_offline_install
+title: Microsoft Store 应用离线安装与改区还原（DisplayCatalog / FE3 / WU）
+description: 在 Windows 上安装 Microsoft Store 分发的 MSIX/AppX 应用并处理商店锁区、Store GUI 灰屏或初始化失败：改区（GeoId）与代理匹配、装完逐项还原系统设置、通过官方 DisplayCatalog + FE3/WU 接口离线下载 msixbundle/msix 并按 SHA1 校验后 Add-AppxPackage 安装、Store 应用安装位置硬约束（PackageRoot/WindowsApps/junction，不能指定任意目录）、AUMID 启动与实测坑清单。触发：用户说商店锁区装不上、Store 灰屏初始化失败、要离线下载 Store 安装包、要挂代理装完恢复原样、想把 Store 应用装到指定目录时。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
